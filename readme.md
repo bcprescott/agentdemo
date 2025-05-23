@@ -30,11 +30,15 @@ Currently available tools include:
 # How to Run
 
 1.  Ensure your Azure OpenAI credentials and model details are correctly set up in a `.env` file (refer to `config.py` if it loads from environment variables).
-2.  Run the main script from your terminal:
+2.  Install the required Python packages:
+    ```bash
+    pip install -r requirements.txt
+    ```
+3.  Run the main script from your terminal:
     ```bash
     python main.py
     ```
-3.  You will be prompted to enter your question.
+4.  You will be prompted to enter your question.
 
 ## Example Usage
 
